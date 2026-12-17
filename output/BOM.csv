@@ -1,0 +1,9 @@
+Component,Package,Exact Part / Electrical Specification,Board Qty
+White LED,2835 SMD,"Bridgelux 2835 6500K 0.5W (150mA max, Vf~3V), anode west",28
+RGB LED,5050 6-pin,Solidlite HL5050A-3C-150MA isolated-die (ASSUMED pinout - verify sample!),24
+White resistor,2512 SMD 1W,39 ohm 1% (Yageo RC2512JK-0739RL),4
+Green resistor,2512 SMD 1W,91 ohm 1% (100 ohm acceptable fallback),4
+Blue resistor,2512 SMD 1W,91 ohm 1% (100 ohm acceptable fallback),4
+Red resistor,2512 SMD 1W,120 ohm 1% (Yageo RC2512FK-07120RL),3
+Bus jumper 1206,1206 SMD 0R,"0 ohm jumper (Yageo AC1206FR-070RL) - bridges single-layer crossings, hand fit",40
+Bus jumper 2512 wide,2512 SMD 0R,0 ohm 2512 for clustered crossings J1/J2 (see README),2
